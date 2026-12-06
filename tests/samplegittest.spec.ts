@@ -13,6 +13,6 @@ test("We are to learn git actions",async ({page}) => { // we are to use test.ski
 
     await page.locator('//a[contains(text(),"CRM")]').click();
 
-    await page.waitForTimeout(5000)
+    await page.waitForTimeout(8000)
 
 })
